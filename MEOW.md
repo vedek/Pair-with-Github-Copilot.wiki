@@ -5,4 +5,4 @@ Meow hates the clock tick, some new variant of a tick disease as you plan to bea
 # e-Ninja
 Meet the new e-Ninja project, with Wyze Car and Github Copilot, as Wyze_Car learns by watching videos projected on the wall.
 Here is a Gallery of HackerRank Certifications with Pair Programming with the CoPilot.
-![](https://www.hackerrank.com/certificates/3a11416daa09)
+[HackerRank Gallery](https://www.hackerrank.com/certificates/3a11416daa09)
