@@ -1,6 +1,6 @@
-
+![labtocat](https://octodex.github.com/images/labtocat.png)
 # MEOW@Hackerrank
-![](https://octodex.github.com/labtocat/)
+
 Welcome to the Meow Page, a reminder that not only is the`` deer tick lurking around, but the clock tick.
 Meow hates the clock tick, some new variant of a tick disease as you plan to beat this tick to the wilderness and adopt a remote workstyle.
 # e-Ninja
